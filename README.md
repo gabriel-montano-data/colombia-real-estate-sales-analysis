@@ -32,9 +32,6 @@ Analysis of real estate sales by city, identifying top-performing cities and sal
 4. Visualized sales by city with Matplotlib.
 5. Identified Cali as the top city with $5,200,000 in sales.
 
-## 📈 Visualization
-
-![Ventas por Ciudad](ventas_por_ciudad.png)
 
 ## 🚀 How to run it
 
