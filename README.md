@@ -2,7 +2,7 @@
 
 Real estate sales analysis in Colombia using Python, Pandas & Matplotlib. Sales performance by city, identifying top-performing cities and sales trends.
 
-![Sales by City](ventas_por_ciudad.png)
+![Sales by City](./ventas_por_ciudad.png)
 
 ## Key Results
 - **Total Sales:** $44,580,000
